@@ -7,7 +7,7 @@ Source: https://github.com/Gathin23/cleanyourtv at commit `294d3d59dc2514e69fed5
 | Path here | Upstream path | State |
 |---|---|---|
 | `launcher/` | `launcher/` | Modified: see below |
-| `tools/` | `tools/` | Unmodified. Left out: `race_calendar.py`, `philips-api.py`, the README generators, Windows scripts |
+| `tools/` | `tools/` | Unmodified, except that links in the notes to pages not copied here point to the original repository. Left out: `race_calendar.py`, `philips-api.py`, the README generators, Windows scripts |
 
 Fonts and icons inside `launcher/` keep their own licences: `launcher/FONT-LICENSE-OFL.txt` (Outfit, SIL OFL 1.1),
 `launcher/ICONS-LICENSE-FLUENT-EMOJI.txt`.

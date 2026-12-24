@@ -127,4 +127,4 @@ ports are different. Two things to keep in mind, as it bridges rather than fixes
 - What it forwards is the plaintext port, though only from `127.0.0.1`, so nothing else on the network
   reaches the TV through it. The Python client needs no relay at all, and a window that is itself
   denied by Local Network privacy still fails: that is the macOS bullet in
-  [docs/TROUBLESHOOTING.md](../docs/TROUBLESHOOTING.md#connecting), not this one.
+  [docs/TROUBLESHOOTING.md](https://github.com/Gathin23/cleanyourtv/blob/294d3d59dc2514e69fed557f46c1ecdfb87a95ec/docs/TROUBLESHOOTING.md#connecting), not this one.
